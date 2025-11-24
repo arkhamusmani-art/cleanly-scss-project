@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+.container {
+  width: 1440px;
+  margin: 0 auto;
+}
+
+nav {
+  padding: 39px 120px 39px 119px;
+  position: fixed;
+  top: 0;
+}
+
+nav ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 40px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li:hover {
+  color: #118AC5;
+}
+
+nav ul li a {
+  color: #121212;
+  text-decoration: none;
+}
+
+.header-info {
+  margin-top: 80px;
+}
+
+.box-radius {
+  width: 706px;
+  height: 801px;
+  background-color: #80C1EF;
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-radius: 0 0 0 350px;
+}
+/*# sourceMappingURL=main.css.map */

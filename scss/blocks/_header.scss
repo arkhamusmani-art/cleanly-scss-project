@@ -1,0 +1,41 @@
+
+nav {
+    padding: 39px 120px 39px 119px;
+    
+    position: fixed;
+    top: 0;
+
+    ul {
+        display: flex;
+        gap: 40px;
+        justify-content: space-between;
+
+        li {
+            list-style: none;
+            
+            &:hover {
+                color: #118AC5;
+            }
+            
+            a {
+                color: #121212;
+                text-decoration: none;
+            }
+        }
+    }
+
+}
+
+.header-info {
+    margin-top: 80px;
+}
+
+.box-radius {
+    width: 706px;
+    height: 801px;
+    background-color: #80C1EF;
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 0 0 0 350px;
+}
